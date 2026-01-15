@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotton Candy Besties 🍬</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-candy: #ffc0cb;
+            --soft-pink: #ffe4e1;
+            --deep-pink: #ff69b4;
+            --white-cream: #fff5f8;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Fredoka', sans-serif;
+            background-color: var(--white-cream);
+            background-image: 
+                radial-gradient(circle, #fff 20%, transparent 20%),
+                radial-gradient(circle, #fff 20%, transparent 20%);
+            background-size: 50px 50px;
+            background-position: 0 0, 25px 25px;
+            color: #555;
+            overflow-x: hidden;
+        }
+
+        /* Dekorasi melayang di background */
+        .floating-emoji {
+            position: fixed;
+            font-size: 2rem;
+            z-index: -1;
+            animation: float 6s infinite ease-in-out;
+            opacity: 0.6;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(20deg); }
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to bottom, #ffc0cb, #fff5f8);
+            border-bottom: 5px dashed var(--deep-pink);
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: var(--deep-pink);
+            text-shadow: 3px 3px white;
+            margin: 0;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: #d14781;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border: 4px solid var(--pink-candy);
+            border-radius: 30px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 10px 0 var(--pink-candy);
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .card::before {
+            content: "🍬";
+            position: absolute;
+            top:
